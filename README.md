@@ -1,8 +1,13 @@
-# ☕ Java Full Stack Development – Cyber Success
+# Java Full Stack Development – Cyber Success
 
-\<p align="center">   \<strong>Learning Java. Building Logic. Growing as a Developer.\</strong>\<br>   A collection of Java programs, practice exercises and coding tasks completed during my Java Full Stack Development training. \</p>
+**Learning Java. Building Logic. Growing as a Developer.**
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Language-Java-orange?style=for-the-badge&logo=java&logoColor=white](https://img.shields.io/badge/Language-Java-orange?style=for-the-badge\&logo=java\&logoColor=white)" alt="Java">   \<img src="[https://img.shields.io/badge/IDE-VS%20Code-blue?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/IDE-VS%20Code-blue?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)" alt="VS Code">   \<img src="[https://img.shields.io/badge/Version%20Control-Git-black?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Version%20Control-Git-black?style=for-the-badge\&logo=git\&logoColor=white)" alt="Git"> \</p>
+A collection of Java programs, coding exercises, assignments, and practical implementations developed during my ongoing Java Full Stack Development training.
+
+![Java](https://img.shields.io/badge/Java-Programming-orange?style=flat-square&logo=openjdk&logoColor=white)
+![VS Code](https://img.shields.io/badge/Editor-VS_Code-blue?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Git](https://img.shields.io/badge/Version_Control-Git-black?style=flat-square&logo=git&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Ongoing-success?style=flat-square)
 
 ---
 
@@ -10,38 +15,38 @@
 
 This repository documents my learning journey through the **Java Full Stack Development Program at Cyber Success**.
 
-It contains Java programs, coding exercises, assignments and practical implementations developed while learning programming fundamentals and object-oriented concepts.
+It contains Java programs, coding exercises, assignments, and practical implementations developed while learning programming fundamentals and object-oriented concepts.
 
-The main purpose of this repository is to maintain my practice work, improve problem-solving skills and track my progress as I develop my Java programming knowledge.
+The purpose of this repository is to maintain my practice work, improve problem-solving skills, and track my progress as I develop my Java programming knowledge.
 
 ## Topics Covered
 
-- **Java Fundamentals:** Basic syntax, variables, data types and operators.
-- **Control Statements:** Conditional statements, loops and switch cases.
-- **Patterns:** Number patterns and character patterns.
-- **Methods:** Method declaration, calling and parameter handling.
-- **Object-Oriented Programming:** Classes, objects, constructors and inheritance.
+- **Java Fundamentals:** Basic syntax, variables, data types, and operators.
+- **Control Statements:** Conditional statements, loops, and switch cases.
+- **Pattern Programs:** Number patterns and character patterns.
+- **Methods:** Method declaration, calling, and parameter handling.
+- **Object-Oriented Programming:** Classes, objects, constructors, and inheritance.
 - **Java Blocks:** Static blocks and instance initialization blocks.
-- **File Handling:** Creating, reading and writing files.
+- **File Handling:** Creating, reading, and writing files.
 - **Serialization:** Object serialization and deserialization.
 - **Practice Tasks:** Assessment questions and programming exercises.
 
-## Technology Used
+## Technologies and Tools
 
-| Technology | Purpose                      |
-| ---------- | ---------------------------- |
-| Java       | Programming language         |
-| JDK        | Java development environment |
-| VS Code    | Code editor                  |
-| Git        | Version control              |
-| GitHub     | Source code management       |
+| Technology | Purpose |
+|---|---|
+| Java | Programming language |
+| JDK | Java development environment |
+| VS Code | Code editor |
+| Git | Version control |
+| GitHub | Source code management |
 
 ## Repository Structure
 
 ```text
 Cyber_Success-JavaFullStack/
 │
-├── Java Programs (.java)
+├── Java Programs
 ├── OOP Concepts
 ├── Methods and Constructors
 ├── Pattern Programs
@@ -49,7 +54,6 @@ Cyber_Success-JavaFullStack/
 ├── Serialization
 ├── Assessment Tests
 ├── Coding Tasks
-└── Country/
 ```
 
 *The repository structure may evolve as new topics and exercises are added.*
@@ -60,20 +64,21 @@ Cyber_Success-JavaFullStack/
 - Understand object-oriented programming concepts.
 - Improve logical thinking and problem-solving.
 - Practice writing clean and understandable Java code.
-- Build a foundation for JDBC, Spring Boot and full-stack development.
+- Build a foundation for JDBC, Spring Boot, and full-stack development.
 - Maintain consistent coding practice throughout the training program.
 
 ## Training Information
 
-- **Program:** Java Full Stack Development
-- **Training Institute:** Cyber Success
-- **Focus:** Java Programming and Full Stack Development
-- **Repository Type:** Learning, Practice and Assignments
-- **Status:** Ongoing Learning
+| Detail | Information |
+|---|---|
+| Program | Java Full Stack Development |
+| Training Institute | Cyber Success |
+| Focus | Java Programming and Full Stack Development |
+| Repository Type | Learning, Practice, and Assignments |
+| Learning Status | **Ongoing** |
 
 ---
 
-\<p align="center">
-&#x20; \<strong>One concept at a time. One program at a time.\</strong>\<br>
-&#x20; \<em>Faito! 🚀\</em>
-\</p>
+**One concept at a time. One program at a time.**
+
+*Faito!*
