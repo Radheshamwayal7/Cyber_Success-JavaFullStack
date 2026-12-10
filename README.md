@@ -4,10 +4,16 @@
 
 A collection of Java programs, coding exercises, assignments, and practical implementations developed during my ongoing Java Full Stack Development training.
 
-![Java](https://img.shields.io/badge/Java-Programming-orange?style=flat-square&logo=openjdk&logoColor=white)
-![VS Code](https://img.shields.io/badge/Editor-VS_Code-blue?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Git](https://img.shields.io/badge/Version_Control-Git-black?style=flat-square&logo=git&logoColor=white)
-![Status](https://img.shields.io/badge/Status-Ongoing-success?style=flat-square)
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-Programming-orange?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/VS_Code-Code_Editor-blue?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+  <img src="https://img.shields.io/badge/Git-Version_Control-black?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/STATUS-ONGOING-success?style=for-the-badge" alt="Ongoing" />
+</p>
 
 ---
 
